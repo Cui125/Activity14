@@ -1,0 +1,50 @@
+---
+title: "Methods of Modeling (MOM) - Activity 14"
+author: "Yehe Cui"
+date: "November 12, 2025"
+format:
+  pdf:
+    toc: true
+    toc-depth: 2
+    number-sections: true
+    df-print: kable
+execute:
+  warning: false
+  message: false
+  echo: false
+editor: visual
+---
+
+```{r}
+#| label: setup
+#| include: false
+suppressPackageStartupMessages({
+  library(tidyverse)
+  library(gt)
+  library(babynames)
+  library(glue)
+})
+theme_set(theme_minimal(base_size = 12))
+
+BRANCH      <- "Army" 
+YEAR_START  <- 2020
+YEAR_END    <- 2021
+
+AF_XLSX <- "US Armed Forces (6_2024).xlsx"
+```
+
+# Armed Forces Data Wrangling Redux (Activities #08 & #10)
+
+In this section, I corrected my earlier data wrangling code so that it works reproducibly on any computer. The dataset has an unusual two-row header, so I cleaned it by reading the branch names from the first row and the sex labels from the second row. I selected the Army as my narrower subset and created a rank-by-gender frequency table, similar to Activity 10 but more focused.
+
+# Popularity of Baby Names (Activity #13)
+
+I chose to compare Emma and Liam because both names show interesting and very different trends over time. Liam rises sharply in the last decade, while Emma remains popular but levels off. These contrasting patterns make them ideal for visual comparison.
+
+# Plotting a Mathematical Function (Activity #04)
+
+The box problem examines how the volume of an open-top box changes as we vary the cut-out size x. I recreated the volume function and plotted it using stat_function in ggplot2. The dashed line shows the value of x that maximizes volume, based on R’s optimize() function.
+
+# What I Feel I’ve Learned So Far
+
+Throughout the course, I learned how to write code, produce clean visualizations, and connect mathematical ideas to real datasets. I also became much more comfortable using Quarto to organize my work and present results in a professional way. This assignment helped me see how code, graphics, and writing all work together.
